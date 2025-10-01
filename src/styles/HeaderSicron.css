@@ -1,0 +1,51 @@
+header {
+    width: 100%;
+    height: 100px;
+
+    padding: 1rem 2rem;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: rgb(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+
+
+    border-bottom: 1px solid #eee;
+}
+
+.container-menu {
+    padding: 1rem;
+
+    position: absolute;
+    top: 80%;
+    right: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background-color: rgb(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    
+    border: 1px solid #eee;
+}
+
+.container-menu a:nth-last-child(n) {
+    border-bottom: 1px solid #141414;
+}
+
+
+
+
+
+.container-logo {
+    display: inline-flex;
+}
+
+.container-logo {
+    height: 100%;
+}
